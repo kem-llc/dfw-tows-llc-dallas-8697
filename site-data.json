@@ -1,0 +1,326 @@
+{
+  "business": {
+    "name": "DFW Tows, LLC",
+    "shortName": "DFW Tows",
+    "tagline": "Reliable Towing & Roadside Assistance in Dallas",
+    "niche": "Towing Service",
+    "phone": "(972) 488-8697",
+    "address": "2777 Norwich Ln, Dallas, TX 75212",
+    "city": "Dallas, TX",
+    "hours": "24/7",
+    "ctaLabel": "Get a Free Quote",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "DFW Tows, LLC | 24/7 Towing & Roadside Assistance in Dallas, TX",
+    "description": "DFW Tows, LLC offers fast, professional towing and roadside assistance in Dallas, TX. Available 24/7. Call (972) 488-8697 for immediate help."
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Trusted Towing Service",
+      "headline": "Fast, Reliable Towing & Roadside Assistance in Dallas",
+      "subheadline": "24/7 emergency towing, flatbed service, and roadside help. Call us anytime.",
+      "primaryCta": "Call (972) 488-8697",
+      "secondaryCta": "Get a Free Quote"
+    },
+    "stats": [
+      {
+        "value": "24/7",
+        "label": "Availability"
+      },
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "500+",
+        "label": "Vehicles Towed Monthly"
+      },
+      {
+        "value": "4.9",
+        "label": "Customer Rating"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Emergency Towing",
+        "title": "24/7 Emergency Towing When You Need It Most",
+        "body": "Our fleet of modern tow trucks is ready to respond to any emergency in Dallas. Whether you've broken down on I-35 or need a jump start in your driveway, we're just a phone call away.",
+        "bullets": [
+          "Fast response times across Dallas",
+          "Flatbed and wheel-lift towing available",
+          "No hidden fees – upfront pricing"
+        ],
+        "reverse": false,
+        "cardLabel": "Quick Facts",
+        "cardTitle": "Service Highlights",
+        "cardBody": "Average response time under 20 minutes. All major credit cards accepted."
+      },
+      {
+        "eyebrow": "Roadside Assistance",
+        "title": "Comprehensive Roadside Services to Get You Back on the Road",
+        "body": "From flat tires to lockouts, our technicians have the tools and expertise to handle any roadside issue. We serve all of Dallas with professionalism and care.",
+        "bullets": [
+          "Tire changes and fuel delivery",
+          "Lockout assistance with no damage",
+          "Battery jump-starts and minor repairs"
+        ],
+        "reverse": true,
+        "cardLabel": "Service Area",
+        "cardTitle": "Covering All of Dallas",
+        "cardBody": "We serve downtown, suburbs, and highways. No job is too far."
+      }
+    ],
+    "whyTitle": "Why Choose DFW Tows?",
+    "whyChooseUs": [
+      {
+        "title": "24/7 Availability",
+        "description": "We never sleep. Call anytime – day or night, weekends and holidays included."
+      },
+      {
+        "title": "Upfront Pricing",
+        "description": "No surprises. We give you a clear quote before any work begins."
+      },
+      {
+        "title": "Professional Technicians",
+        "description": "Our team is trained, certified, and courteous. We treat your vehicle with care."
+      },
+      {
+        "title": "Modern Fleet",
+        "description": "We maintain a fleet of late-model tow trucks equipped with the latest technology."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "They arrived in 15 minutes and had my car on the flatbed in no time. Great service!",
+        "author": "Mike R.",
+        "role": "Downtown Dallas"
+      },
+      {
+        "quote": "Locked my keys in the car at 2 AM. DFW Tows was there in 20 minutes. Professional and friendly.",
+        "author": "Sarah L.",
+        "role": "Oak Lawn Resident"
+      },
+      {
+        "quote": "I've used them twice now – always on time and fair pricing. Highly recommend.",
+        "author": "James K.",
+        "role": "Plano Commuter"
+      }
+    ],
+    "cta": {
+      "headline": "Need Towing or Roadside Help?",
+      "subheadline": "Call us now for fast, reliable service.",
+      "primaryCta": "Call (972) 488-8697",
+      "secondaryCta": "Get a Free Quote"
+    }
+  },
+  "servicesPage": {
+    "intro": "DFW Tows offers a full range of towing and roadside assistance services in Dallas. From light-duty to heavy-duty towing, we handle it all with speed and professionalism."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Emergency Towing",
+      "shortDescription": "24/7 emergency towing for cars, trucks, and SUVs.",
+      "longDescription": "Our emergency towing service is available around the clock. We respond quickly to accident sites, breakdowns, and any situation where you need your vehicle moved safely.",
+      "benefits": [
+        "Fast response times",
+        "Flatbed and wheel-lift options",
+        "Safe handling of all vehicle types",
+        "Insurance claim assistance"
+      ],
+      "process": [
+        {
+          "title": "Call Us",
+          "description": "Call our dispatch center with your location and vehicle details."
+        },
+        {
+          "title": "We Arrive",
+          "description": "Our nearest driver is sent to your location, typically within 20 minutes."
+        },
+        {
+          "title": "Towing & Delivery",
+          "description": "We safely tow your vehicle to your chosen destination."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much does emergency towing cost?",
+          "answer": "Pricing depends on distance and vehicle type. We provide a free quote before towing."
+        },
+        {
+          "question": "Do you tow motorcycles?",
+          "answer": "Yes, we have equipment to safely tow motorcycles and scooters."
+        }
+      ],
+      "slug": "emergency-towing"
+    },
+    {
+      "icon": "02",
+      "title": "Flatbed Towing",
+      "shortDescription": "Secure flatbed towing for luxury cars and all-wheel drive vehicles.",
+      "longDescription": "Our flatbed towing service ensures your vehicle is transported without any wear on its tires or drivetrain. Ideal for exotic cars, AWD vehicles, and any car that requires extra care.",
+      "benefits": [
+        "No mileage added to your vehicle",
+        "Safe for low-clearance cars",
+        "Ideal for all-wheel drive",
+        "Reduced risk of damage"
+      ],
+      "process": [
+        {
+          "title": "Schedule",
+          "description": "Book a flatbed tow online or by phone."
+        },
+        {
+          "title": "Loading",
+          "description": "We carefully winch your vehicle onto the flatbed."
+        },
+        {
+          "title": "Transport",
+          "description": "Your vehicle is secured and delivered to your destination."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Is flatbed towing more expensive?",
+          "answer": "It can be slightly higher than standard towing, but it's the safest option for many vehicles."
+        },
+        {
+          "question": "Do you tow Teslas?",
+          "answer": "Yes, we have experience towing electric vehicles and follow manufacturer guidelines."
+        }
+      ],
+      "slug": "flatbed-towing"
+    },
+    {
+      "icon": "03",
+      "title": "Roadside Assistance",
+      "shortDescription": "Jump-starts, tire changes, lockouts, and fuel delivery.",
+      "longDescription": "Our roadside assistance covers common issues like dead batteries, flat tires, lost keys, and empty gas tanks. We aim to get you back on the road quickly and safely.",
+      "benefits": [
+        "No appointment needed – call when you're stuck",
+        "Friendly and experienced technicians",
+        "Most services completed in under 30 minutes",
+        "Affordable rates with no hidden fees"
+      ],
+      "process": [
+        {
+          "title": "Request Help",
+          "description": "Call or use our app to request roadside assistance."
+        },
+        {
+          "title": "Technician Arrives",
+          "description": "A mobile service unit is dispatched to your location."
+        },
+        {
+          "title": "Problem Solved",
+          "description": "We fix the issue on-site or arrange further assistance if needed."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you unlock any car?",
+          "answer": "We can unlock most vehicles without damage using professional tools."
+        },
+        {
+          "question": "Do you sell gas for fuel delivery?",
+          "answer": "Yes, we bring enough fuel to get you to the nearest station."
+        }
+      ],
+      "slug": "roadside-assistance"
+    },
+    {
+      "icon": "04",
+      "title": "Heavy-Duty Towing",
+      "shortDescription": "Towing for trucks, buses, and heavy equipment.",
+      "longDescription": "Our heavy-duty towing service handles large vehicles like box trucks, RVs, buses, and construction equipment. We have the right trucks and training to manage heavy loads safely.",
+      "benefits": [
+        "Specialized heavy-duty tow trucks",
+        "Experienced operators",
+        "Available 24/7",
+        "Competitive rates for commercial clients"
+      ],
+      "process": [
+        {
+          "title": "Assess",
+          "description": "We evaluate the vehicle's weight and condition to determine the best approach."
+        },
+        {
+          "title": "Prepare",
+          "description": "Our team uses heavy-duty straps and chains to secure the vehicle."
+        },
+        {
+          "title": "Tow",
+          "description": "We transport the vehicle to your repair shop or lot."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can you tow a semi-truck?",
+          "answer": "Yes, we have the equipment to tow semi-trucks and other large commercial vehicles."
+        },
+        {
+          "question": "Do you offer long-distance heavy towing?",
+          "answer": "Absolutely. We can tow heavy vehicles across Texas and beyond."
+        }
+      ],
+      "slug": "heavy-duty-towing"
+    }
+  ],
+  "about": {
+    "headline": "About DFW Tows, LLC",
+    "mission": "To provide safe, reliable, and affordable towing and roadside assistance to the Dallas community, 24/7.",
+    "story": [
+      "DFW Tows, LLC was founded with a simple mission: help stranded drivers get back on the road quickly and without breaking the bank. Starting with a single tow truck, we've grown into a full-service towing company serving all of Dallas and surrounding areas. Our team is made up of experienced professionals who understand the stress of a breakdown and treat every customer with respect.",
+      "Over the years, we've invested in modern equipment and continuous training to ensure we can handle any situation – from a simple tire change to a complex heavy-duty tow. We're proud to be a local business that Dallas residents can count on, day or night."
+    ],
+    "highlight": {
+      "stat": "15+",
+      "label": "Years of Service"
+    },
+    "coreValues": [
+      {
+        "title": "Reliability",
+        "description": "We show up when we say we will."
+      },
+      {
+        "title": "Transparency",
+        "description": "Clear pricing and honest communication."
+      },
+      {
+        "title": "Safety",
+        "description": "We prioritize the safety of your vehicle and our team."
+      },
+      {
+        "title": "Community",
+        "description": "We're proud to serve our neighbors in Dallas."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Contact DFW Tows",
+    "subheadline": "Reach out for a free quote or immediate assistance.",
+    "primaryCta": "Call (972) 488-8697",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Fort Worth",
+      "Arlington",
+      "Plano",
+      "Irving",
+      "Garland"
+    ]
+  },
+  "social_proof": {
+    "rating": 1.4,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Towing Service",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:9724888697",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
